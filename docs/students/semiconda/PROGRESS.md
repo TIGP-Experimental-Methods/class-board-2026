@@ -151,3 +151,16 @@
   "What was verified" section, then add the GIF to the wall card.
 - **Gotchas:** I can't stop a stopwatch to the millisecond, so test 1 rests on the board's own timing. The iPhone
   marked the video as portrait although it was filmed level, so players turned it sideways.
+
+## 2026-11-27 — Project 2: results on the page, the page reviewed, the GIF on the wall
+
+- **Done:** the project page now shows the measured results and the GIF at the top. Tests 2 and 4 are described
+  for the 60 fps camera, and test 1 is the board's own time only. I went through "What was verified", the last
+  part of the page I hadn't reviewed: no stopwatch, no dates, no test that wasn't run, and a plainer sentence for
+  the laptop tests. The GIF is now sharper (760 px, readable phone text, 6 MB) and is on the class wall card too.
+- **Verified:** the page loads at https://semiconda.github.io/esp32-morse/ with the GIF and every result
+  filled in. The wall card shows the GIF.
+- **Next:** nothing required for Project 2. Optional: the results in the README, and keeping or dropping the
+  in-browser PARIS demo now that the GIF shows the real board.
+- **Gotchas:** a GIF of a phone video gets large fast, because camera noise changes every frame. Ordered dithering
+  and light denoising kept it under the wall's 8 MB limit.
